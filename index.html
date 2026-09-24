@@ -5,19 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MoonAlly — Ergonomic Rocking Kneeling Chair</title>
 <meta name="description" content="A rocking kneeling chair engineered for posture and made to be seen — oak veneer frame, slate blue chenille-weave, 40D high-density foam. 5-year warranty.">
+<link rel="canonical" href="https://www.moonally.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.moonally.com/">
+<meta property="og:site_name" content="MoonAlly">
 <meta property="og:title" content="MoonAlly — Built to Change How You Sit">
 <meta property="og:description" content="Oak veneer, slate blue chenille-weave, and foam that doesn't flatten by week two. 5-year warranty.">
 <meta property="og:image" content="https://www.moonally.com/assets/product-picture.jpeg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f5f2">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="stylesheet" href="/style.css?v=20260917a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<link rel="stylesheet" href="/style.css?v=20260924a">
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "MoonAlly Ergonomic Rocking Kneeling Chair",
+  "image": ["https://www.moonally.com/assets/product-picture.jpeg"],
+  "description": "A rocking kneeling chair engineered for posture and made to be seen — oak veneer frame, slate blue chenille-weave upholstery, 40D high-density foam, tool-free height adjustment. 5-year warranty.",
+  "brand": { "@type": "Brand", "name": "MoonAlly" },
+  "material": "Oak veneer plywood, chenille-weave fabric, 40D high-density foam",
+  "color": "Slate blue",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.com/dp/B0HGMM4F28",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "warranty": "5-year limited warranty"
+  }
+}
+</script>
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="site-header">
   <div class="container bar">
-    <a href="/" class="logo" aria-label="MoonAlly home"><img src="/assets/logo.png" alt="MoonAlly"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="site-nav">
+    <a href="/" class="logo" aria-label="MoonAlly home"><img src="/assets/logo.png" alt="MoonAlly" width="88" height="44"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav">
       <a href="#product">Product</a>
       <a href="/support/">Guide</a>
       <a href="https://warranty.moonally.com">Warranty</a>
@@ -26,13 +59,17 @@
   </div>
 </header>
 
-<!-- Hero -->
+<main id="main">
+
+<!-- Hero (no reveal animation here: it is the first thing the visitor sees) -->
 <section class="hero">
   <div class="container split">
-    <div class="reveal">
+    <div class="hero-copy">
       <span class="eyebrow">Ergonomic Seating, Reconsidered</span>
       <h1>Built to Change <em>How You Sit</em></h1>
       <p class="lead">A rocking kneeling chair engineered for posture and made to be seen — oak veneer, slate blue chenille-weave, and foam that doesn't flatten by week two.</p>
+      <!-- Social proof: remove the `hidden` attribute and update the numbers once the Amazon listing has reviews. -->
+      <a class="rating" href="https://www.amazon.com/dp/B0HGMM4F28#customerReviews" target="_blank" rel="noopener" hidden><span class="stars" aria-hidden="true">★★★★★</span><b>4.8</b> · 120 reviews on Amazon</a>
       <div class="cta-row">
         <a href="https://www.amazon.com/dp/B0HGMM4F28" class="btn btn-primary" target="_blank" rel="noopener">Buy on Amazon <span class="arrow">→</span></a>
         <a href="#product" class="btn btn-outline">See the Details</a>
@@ -43,9 +80,12 @@
         <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Ships free with Prime</span>
       </div>
     </div>
-    <div class="hero-visual reveal d1">
+    <div class="hero-visual">
       <div class="product">
-        <img src="/assets/product-picture.jpeg" alt="MoonAlly kneeling chair in slate blue chenille-weave with oak veneer frame and rocking base" width="1024" height="1024">
+        <picture>
+          <source type="image/webp" srcset="/assets/product-480.webp 480w, /assets/product-768.webp 768w, /assets/product-1024.webp 1024w" sizes="(max-width: 860px) calc(100vw - 92px), 520px">
+          <img src="/assets/product-768.jpeg" alt="MoonAlly kneeling chair in slate blue chenille-weave with oak veneer frame and rocking base" width="1024" height="1024" fetchpriority="high" decoding="async">
+        </picture>
       </div>
       <div class="tag"><b>5 yrs</b>warranty, registered in minutes</div>
     </div>
@@ -65,13 +105,17 @@
 <!-- Story -->
 <section class="story" id="product">
   <div class="container split">
-    <figure class="media r-32 reveal" aria-label="Lifestyle photo placeholder">
-      <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg><em>In the room</em><span>Photography coming soon</span></div>
+    <!-- Lifestyle photo slot (3:2). Currently shows the product photo; swap the <picture> for the "In the room" shot when it is ready. -->
+    <figure class="media r-32 photo reveal">
+      <picture>
+        <source type="image/webp" srcset="/assets/product-480.webp 480w, /assets/product-768.webp 768w" sizes="(max-width: 860px) calc(100vw - 56px), 560px">
+        <img class="contain" src="/assets/product-768.jpeg" alt="MoonAlly rocking kneeling chair, side view" width="1024" height="1024" loading="lazy" decoding="async">
+      </picture>
     </figure>
     <div class="reveal d1">
       <span class="eyebrow">Why MoonAlly</span>
       <h2>A Chair for How You Actually Work</h2>
-      <p class="statement" style="margin-top:22px">Sitting still all day is the problem, <em>not the chair.</em></p>
+      <p class="statement">Sitting still all day is the problem, <em>not the chair.</em></p>
       <p>MoonAlly's rocking base keeps your core lightly engaged and lets you shift positions — kneeling, upright, leaning back — without breaking focus or getting up.</p>
       <p>It's also a piece of furniture you choose to keep in view. Oak veneer and slate blue chenille-weave were picked to sit next to a real desk in a real room, not to disappear into a closet when guests come over.</p>
     </div>
@@ -109,25 +153,27 @@
         </div>
       </div>
       <div class="visual reveal d1">
-        <figure class="media r-34" aria-label="Detail photo placeholder">
-          <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M3 12h4M17 12h4M12 3v4M12 17v4"/></svg><em>Up close</em><span>Detail shots coming soon</span></div>
+        <!-- Detail photo slot (3:4). Currently a crop of the product photo; swap for the studio close-up when it is ready. -->
+        <figure class="media r-34">
+          <picture>
+            <source type="image/webp" srcset="/assets/product-detail.webp">
+            <img src="/assets/product-detail.jpeg" alt="Close-up of the slate blue chenille seat, knee pad and oak veneer frame" width="600" height="800" loading="lazy" decoding="async">
+          </picture>
         </figure>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Film + first two weeks -->
+<!-- First two weeks -->
+<!-- Product film slot: when the video is ready, add before .steps:
+     <figure class="media r-169 reveal"><video src="/assets/film.mp4" poster="/assets/film-poster.jpg" controls playsinline preload="none"></video></figure> -->
 <section class="film band-navy on-dark">
   <div class="container">
     <div class="section-head center reveal">
-      <span class="eyebrow">See It Move</span>
+      <span class="eyebrow">Getting Started</span>
       <h2>Your First Two Weeks</h2>
     </div>
-    <figure class="media r-169 reveal" aria-label="Product film placeholder">
-      <div class="ph"><em>The MoonAlly film</em><span>Video coming soon</span></div>
-      <div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></div>
-    </figure>
     <div class="steps">
       <div class="step reveal"><span class="n">Days 1–3</span><h3>Start short</h3><p>Start with 20–30 minute sessions. Your body is adjusting to a new position, and mild shin pressure in the first few days is expected and temporary.</p></div>
       <div class="step reveal d1"><span class="n">Week 1–2</span><h3>Extend and tighten</h3><p>Extend your sitting time gradually. After the first week, tighten the cross-bolts as the oak settles into place for a more secure fit.</p></div>
@@ -136,24 +182,24 @@
   </div>
 </section>
 
-<!-- Research -->
+<!-- How it works -->
 <section class="research band-sand">
   <div class="container">
     <div class="section-head center reveal">
-      <span class="eyebrow">The Evidence</span>
-      <h2>Backed by Ergonomic Research</h2>
-      <p class="lead">Independent studies on kneeling-chair posture point to the same three benefits.</p>
+      <span class="eyebrow">Designed With Posture In Mind</span>
+      <h2>How the Rocking Base Works With Your Body</h2>
+      <p class="lead">Every part of the chair — the tilt of the seat, the depth of the foam, the curve of the base — is built around one idea: a body that moves stays comfortable longer than a body that sits still.</p>
     </div>
     <div class="stats">
-      <div class="stat reveal"><div class="num">40<small>%</small></div><div class="lbl">Less Back Pressure</div><div class="src">Journal of Occupational Health, 2019</div></div>
-      <div class="stat reveal d1"><div class="num">70<small>%</small></div><div class="lbl">Better Focus</div><div class="src">Ergonomics Society, 2020</div></div>
-      <div class="stat reveal d2"><div class="num">85<small>%</small></div><div class="lbl">Improved Posture</div><div class="src">Clinical Biomechanics, 2020</div></div>
+      <div class="stat reveal"><div class="num">Open Hip Angle</div><div class="lbl">Natural Pelvic Tilt</div><div class="src">The kneeling posture opens your hips and lets your spine settle into its natural curve.</div></div>
+      <div class="stat reveal d1"><div class="num">40D</div><div class="lbl">High-Density Foam</div><div class="src">Firmer, thicker foam holds its shape under weight instead of flattening through the day.</div></div>
+      <div class="stat reveal d2"><div class="num">Rocking Base</div><div class="lbl">Built-In Micro-Movement</div><div class="src">A gentle back-and-forth motion keeps your core lightly engaged without breaking focus.</div></div>
     </div>
   </div>
 </section>
 
 <!-- Specs -->
-<section class="specs band-white" id="specs">
+<section class="specs" id="specs">
   <div class="container split">
     <div class="reveal">
       <span class="eyebrow">Specifications</span>
@@ -204,18 +250,18 @@
       <h2>Before You Buy</h2>
     </div>
     <div class="faq-list reveal">
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Will it fit under my desk?<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+      <details class="faq-item" name="faq">
+        <summary class="faq-q">Will it fit under my desk?<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Seat height is about 20", and it works comfortably with desks from 29" to 35" high — the range most standard and sit-stand desks fall into.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Is it stable?<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary class="faq-q">Is it stable?<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>Yes. The rocking motion is a controlled, intentional design feature — the oak frame itself stays rigid. Tighten the cross-bolts after the first week as the wood settles.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">How long does assembly take?<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary class="faq-q">How long does assembly take?<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="faq-a"><p>About 15–20 minutes with the included manual and hardware. No power tools needed.</p></div>
-      </div>
+      </details>
     </div>
     <div class="cta-row" style="justify-content:center;margin-top:36px">
       <a href="/support/#faq" class="link-arrow">All questions →</a>
@@ -223,11 +269,13 @@
   </div>
 </section>
 
+</main>
+
 <footer class="site-footer">
   <div class="container">
     <div class="top">
       <div class="brand">
-        <img src="/assets/logo.png" alt="MoonAlly">
+        <img src="/assets/logo.png" alt="MoonAlly" width="80" height="40" loading="lazy">
         <p>Better posture, better looking at it.</p>
       </div>
       <div><h4>Product</h4><ul><li><a href="#product">Why MoonAlly</a></li><li><a href="#specs">Specifications</a></li><li><a href="https://www.amazon.com/dp/B0HGMM4F28" target="_blank" rel="noopener">Buy on Amazon</a></li></ul></div>
@@ -241,6 +289,12 @@
   </div>
 </footer>
 
-<script src="/site.js?v=20260917a"></script>
+<!-- Mobile sticky CTA: appears once the hero has scrolled out of view -->
+<div class="sticky-cta">
+  <div class="txt"><b>MoonAlly Chair</b><span>5-year warranty · Ships free with Prime</span></div>
+  <a href="https://www.amazon.com/dp/B0HGMM4F28" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Buy on Amazon</a>
+</div>
+
+<script src="/site.js?v=20260924a"></script>
 </body>
 </html>
